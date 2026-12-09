@@ -1,0 +1,608 @@
+{
+ "cases": [
+  {
+   "id": "case1",
+   "group": "config",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.3 meters high. Each floor has 6 north-facing windows (1.5 m × 1.5 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 45 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "case3",
+   "group": "config",
+   "flow": "single",
+   "prompt": "My building is 10 meters long and 10 meters wide, with three stories. Each floor is 2.8 meters high. Each floor has 7 north-facing windows (0.75 m × 1.5 m), 8 east-facing, 7 south-facing, and 6 west-facing windows of the same size. The building orientation is 15 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 10.0,
+    "width": 10.0,
+    "floor_height": 2.8,
+    "floors": 3,
+    "orientation": 15,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 7,
+      "width": 0.75,
+      "height": 1.5
+     },
+     "east": {
+      "count": 8,
+      "width": 0.75,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 0.75,
+      "height": 1.5
+     },
+     "west": {
+      "count": 6,
+      "width": 0.75,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 84
+   }
+  },
+  {
+   "id": "case4",
+   "group": "config",
+   "flow": "single",
+   "prompt": "My building is 10 meters long and 12 meters wide, with 1 stories. Each floor is 6.5 meters high. Each floor has 7 north-facing windows (1 m × 4.5 m), 10 east-facing, 10 south-facing, and 10 west-facing windows of the same size. The building orientation is 75 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 10.0,
+    "width": 12.0,
+    "floor_height": 6.5,
+    "floors": 1,
+    "orientation": 75,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 7,
+      "width": 1.0,
+      "height": 4.5
+     },
+     "east": {
+      "count": 10,
+      "width": 1.0,
+      "height": 4.5
+     },
+     "south": {
+      "count": 10,
+      "width": 1.0,
+      "height": 4.5
+     },
+     "west": {
+      "count": 10,
+      "width": 1.0,
+      "height": 4.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 1,
+    "fenestration": 37
+   }
+  },
+  {
+   "id": "case5",
+   "group": "config",
+   "flow": "single",
+   "prompt": "My building is 20 meters long and 5 meters wide, with 17 stories. Each floor is 3.0 meters high. Each floor has 9 north-facing windows (1 m × 1.5 m), 1 east-facing, 10 south-facing, and 1 west-facing windows of the same size. The building orientation is 4 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.0,
+    "width": 5.0,
+    "floor_height": 3.0,
+    "floors": 17,
+    "orientation": 4,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 9,
+      "width": 1.0,
+      "height": 1.5
+     },
+     "east": {
+      "count": 1,
+      "width": 1.0,
+      "height": 1.5
+     },
+     "south": {
+      "count": 10,
+      "width": 1.0,
+      "height": 1.5
+     },
+     "west": {
+      "count": 1,
+      "width": 1.0,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 17,
+    "fenestration": 357
+   }
+  },
+  {
+   "id": "case6",
+   "group": "config",
+   "flow": "single",
+   "prompt": "My building is 10 meters long and 10 meters wide, with 2 stories. Each floor is 4.0 meters high. Each floor has 1 north-facing windows (8.5 m × 2.5 m), 1 east-facing, 1 south-facing, and 1 west-facing windows of the same size. The building orientation is 0 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 10.0,
+    "width": 10.0,
+    "floor_height": 4.0,
+    "floors": 2,
+    "orientation": 0,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 1,
+      "width": 8.5,
+      "height": 2.5
+     },
+     "east": {
+      "count": 1,
+      "width": 8.5,
+      "height": 2.5
+     },
+     "south": {
+      "count": 1,
+      "width": 8.5,
+      "height": 2.5
+     },
+     "west": {
+      "count": 1,
+      "width": 8.5,
+      "height": 2.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 2,
+    "fenestration": 8
+   }
+  },
+  {
+   "id": "A0",
+   "group": "config",
+   "flow": "multi",
+   "prompt": "Now I want to start a multi-zone building simulation.\nThe building has one floor with a ceiling height of 2.5 m. The overall plan fits within 9 m east-west by 10 m north-south, and the southwest area of that rectangle is open ground rather than enclosed space.\nRoom_3 is 3.0 m wide and 4.0 m deep, in the southeast corner.\nThe Balcony is 3.0 m wide and 1.7 m deep, directly west of Room_3, with their south walls flush.\nLiving_1 is 3.0 m wide and 5.3 m deep, directly north of the Balcony, sharing the Balcony's entire north wall, with their west walls flush.\nRoom_2 is 3.0 m wide and 3.0 m deep, directly north of Room_3, sharing Room_3's entire north wall.\nRoom_1 is 3.0 m wide and 4.0 m deep, directly west of Living_1, sharing Room_1's entire east wall, with their north walls flush.\nStorage is 2.7 m wide and 3.0 m deep, directly north of Room_1, with their west walls flush.\nLiving_2 is 3.6 m wide and 3.0 m deep, directly east of Storage, sharing Storage's entire east wall.\nThe Bathroom is 2.7 m wide and 3.0 m deep, directly east of Living_2, sharing Living_2's entire east wall.\nAdditionally, regarding exterior windows:\nThe south exterior wall of room \"Balcony\" has one exterior window (2.5m long × 2m high), and the west exterior wall has one exterior window (1.3m long × 2m high);\nThe south exterior wall of room \"Room_3\" has one exterior window (2.3m long × 1.2m high);\nRoom \"Room_1\" has one exterior window on its south exterior wall (2.7m long × 1.2m high) and one on its west exterior wall (1.7m long × 1.2m high);\nRoom \"Room_2\" has one exterior window on its east exterior wall (1.5m long × 1.2m high);\nRoom \"Storage\" has one exterior window on its north exterior wall (0.9m long × 1.2m high);\nRoom \"Living_2\" has one exterior window on its north exterior wall (1.5m long × 1.2m high);\nRoom \"Bathroom\" has one exterior window on its north exterior wall (0.82m long × 0.75m high).\nRegarding interior windows: On the shared interior wall between Room \"Balcony\" and Room \"Living_1\", there is a glass door (2.5m long × 1.9m high).\nThe building's orientation is 0 degrees. The building is located in Seoul, South Korea.",
+   "reference": null,
+   "expected": {
+    "zones": 8,
+    "fenestration": 11
+   }
+  },
+  {
+   "id": "A1",
+   "group": "config",
+   "flow": "multi",
+   "prompt": "Now I want to start a multi-zone building simulation.\nThe building has one floor with a ceiling height of 2.7 m. The overall plan fits within 10.2 m east-west by 9.0 m north-south, and parts of that rectangle are open ground rather than enclosed space.\nRoom_1 is 3.5 m wide and 3.7 m deep, in the southwest corner.\nThe Closet is 2.3 m wide and 1.0 m deep, directly north of Room_1, with their west walls flush.\nRoom_2 is 3.5 m wide and 2.9 m deep, directly north of the Closet, with their west walls flush.\nRoom_2_Balcony is 3.5 m wide and 1.4 m deep, directly north of Room_2, sharing Room_2's entire north wall.\nThe Bedroom_Hallway is 4.2 m wide and 1.0 m deep, directly east of the Closet, sharing the Closet's entire east wall.\nThe Bathroom is 3.0 m wide and 1.7 m deep, directly south of the Bedroom_Hallway, with their east walls flush.\nRoom_3 is 3.0 m wide and 3.9 m deep, directly north of the Bedroom_Hallway, with their east walls flush.\nThe Livingroom is 3.7 m wide and 5.6 m deep, directly east of the Bathroom, with their south walls flush.\nLivingroom_Balcony is 3.7 m wide and 1.4 m deep, directly north of the Livingroom, sharing the Livingroom's entire north wall.\nThe Kitchen is 2.5 m wide and 2.0 m deep, directly south of the Livingroom, with their west walls flush.\nLivingroom_Hallway is 1.2 m wide and 2.0 m deep, directly east of the Kitchen, sharing the Kitchen's entire east wall.\nAdditionally, regarding exterior windows:\nThe north exterior wall of room \"Livingroom_Balcony\" has one exterior window (2.5m long × 2m high), and the east exterior wall has one exterior window (1.3m long × 2m high);\nThe east exterior wall of room \"Room_1\" has one exterior window (1.2m long × 1.2m high);\nThe north exterior wall of room \"Room_2_Balcony\" has one exterior window (2.5m long × 2m high);\nThe north exterior wall of room \"Room_3\" has one exterior window (2.5m long × 1.2m high);\nThe west exterior wall of room \"Kitchen\" has one exterior window (1.0m long × 1.2m high);\nThe south exterior wall of room \"Bathroom\" has one exterior window (0.9m long × 1.2m high);\nRegarding interior windows: On the shared interior wall between Room \"Room_2_Balcony\" and Room \"Room_2\", there is a glass door (1.5m long × 2.0 m high);\nOn the shared interior wall between Room \"Livingroom_Balcony\" and Room \"Livingroom\", there is a glass door (2.0 m long × 2.0 m high);\nThe building's orientation is 0 degrees. The building is located in Seoul, South Korea.",
+   "reference": null,
+   "expected": {
+    "zones": 11,
+    "fenestration": 11
+   }
+  },
+  {
+   "id": "A2",
+   "group": "config",
+   "flow": "multi",
+   "prompt": "Now I want to start a multi-zone building simulation.\nThe building has one floor with a ceiling height of 2.6 m. The overall plan fits within 9.5 m east-west by 9.2 m north-south, and parts of that rectangle are open ground rather than enclosed space.\nLivingroom_Balcony is 3.5 m wide and 1.9 m deep, in the northeast corner.\nThe Livingroom is 3.5 m wide and 5.9 m deep, directly south of Livingroom_Balcony, sharing its entire south wall.\nRoom_2 is 2.8 m wide and 2.9 m deep, directly west of the Livingroom, with their north walls flush.\nThe Bedroom_Hallway is 2.8 m wide and 1.1 m deep, directly south of Room_2, sharing Room_2's entire south wall.\nThe Kitchen is 2.0 m wide and 3.3 m deep, directly south of the Bedroom_Hallway, with their east walls flush.\nThe Bathroom is 2.4 m wide and 1.9 m deep, directly west of the Kitchen, with their north walls flush.\nThe Closet is 1.6 m wide and 1.9 m deep, directly west of the Bathroom, sharing its entire west wall.\nRoom_1 is 3.2 m wide and 4.0 m deep, directly north of the Closet, with their west walls flush.\nRoom_1_Balcony is 1.4 m wide and 1.2 m deep, directly north of Room_1, with its west wall 1.0 m east of Room_1's west wall.\nRoom_2_Balcony is 1.2 m wide and 1.2 m deep, directly north of Room_2, centered on Room_2's north wall.\nAdditionally, regarding exterior windows:\nThe north exterior wall of room \"Room_1_Balcony\" has one exterior window (1.1m long × 1.2m high);\nThe north exterior wall of room \"Room_2_Balcony\" has one exterior window (1.1m long × 1.2m high);\nThe north exterior wall of room \"Livingroom_Balcony\" has one exterior window (2.5m long × 2.0m high);\nThe south exterior wall of room \"Bathroom\" has one exterior window (0.9m long × 1.2m high);\nThe west exterior wall of room \"Kitchen\" has one exterior window (1.0m long × 1.2m high);\nRegarding interior windows:\nOn the shared interior wall between Room \"Room_1_Balcony\" and Room \"Room_1\", there is a glass door (1.1m long × 2.4 m high);\nOn the shared interior wall between Room \"Room_2_Balcony\" and Room \"Room_2\", there is a glass door (1.1m long × 2.4 m high);\nOn the shared interior wall between Room \"Livingroom_Balcony\" and Room \"Livingroom\", there is a glass door (2.0 m long × 2.0 m high);\nThe building's orientation is 0 degrees. The building is located in Seoul, South Korea.",
+   "reference": null,
+   "expected": {
+    "zones": 10,
+    "fenestration": 11
+   }
+  },
+  {
+   "id": "A3",
+   "group": "config",
+   "flow": "multi",
+   "prompt": "Now I want to start a multi-zone building simulation.\nThe building has one floor with a ceiling height of 2.5 m. The overall plan fits within 9.7 m east-west by 10.9 m north-south, and parts of that rectangle are open ground rather than enclosed space.\nLivingroom_Balcony is 3.6 m wide and 1.6 m deep, in the southeast corner.\nThe Livingroom is 3.6 m wide and 7.1 m deep, directly north of Livingroom_Balcony, sharing its entire north wall.\nKitchen_Hallway is 2.0 m wide and 0.4 m deep, directly north of the Livingroom, with their west walls flush.\nThe Bathroom is 1.8 m wide and 2.8 m deep, directly west of Kitchen_Hallway, with their north walls flush.\nRoom_2 is 2.5 m wide and 2.8 m deep, directly west of the Bathroom, sharing the Bathroom's entire west wall.\nRoom_1_Hallway is 1.4 m wide and 1.3 m deep, directly south of Room_2, with their west walls flush.\nThe Hallway is 2.9 m wide and 1.3 m deep, directly east of Room_1_Hallway, sharing its entire east wall.\nRoom_3 is 2.9 m wide and 4.0 m deep, directly south of the Hallway, sharing the Hallway's entire south wall.\nRoom_1 is 3.2 m wide and 4.0 m deep, directly west of Room_3, sharing Room_3's entire west wall.\nRoom_1_Bathroom is 1.8 m wide and 2.3 m deep, directly north of Room_1, with their west walls flush.\nThe Kitchen is 2.7 m wide and 1.8 m deep, directly north of Kitchen_Hallway, with their east walls flush.\nLivingroom_Hallway is 1.6 m wide and 2.2 m deep, directly east of Kitchen_Hallway, with their south walls flush.\nAdditionally, regarding exterior windows:\nThe north exterior wall of room \"Bathroom\" has one exterior window (0.9m long × 1.2m high);\nThe south exterior wall of room \"Livingroom_Balcony\" has one exterior window (3.4m long × 2.4m high);\nThe south exterior wall of room \"Room_1\" has one exterior window (3.0m long × 1.2m high);\nThe south exterior wall of room \"Room_3\" has one exterior window (2.6m long × 1.2m high);\nThe west exterior wall of room \"Room_1_Bathroom\" has one exterior window (1.0m long × 1.2m high);\nThe west exterior wall of room \"Room_2\" has one exterior window (1.5m long × 1.2m high);\nThe west exterior wall of room \"Kitchen\" has one exterior window (1.0m long × 1.2m high);\nRegarding interior windows:\nOn the shared interior wall between Room \"Livingroom_Balcony\" and Room \"Livingroom\", there is a glass door (2.5 m long × 2.0 m high);\nThe building's orientation is 0 degrees. The building is located in Seoul, South Korea.",
+   "reference": null,
+   "expected": {
+    "zones": 12,
+    "fenestration": 9
+   }
+  },
+  {
+   "id": "R2",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "Please simulate a three-level public building in Seoul. Footprint dimensions are 20.8 m by 14.2 m. Storey height is 3.3 m. Rotate the building by 45°. Add identical glazing on every floor: north façade 6 windows, east 5, south 7, west 2; each window is 1.5 × 1.5 m. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R3",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "Orientation is 45 degrees. The project location is Seoul, South Korea. Windows are 1.5 m × 1.5 m and arranged per façade: N=6, E=5, S=7, W=2 on each floor. The building has 3 floors, floor height is 3.3 m, and the footprint is 20.8 m × 14.2 m. I want to start this building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R4a",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.3 meters high. Each floor has 6 north-facing windows (1.5 m × 1.5 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 0 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 0,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R4b",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.3 meters high. Each floor has 6 north-facing windows (1.5 m × 1.5 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 90 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 90,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R4c",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.3 meters high. Each floor has 6 north-facing windows (1.5 m × 1.5 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 135 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 135,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R5a",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.0 meters high. Each floor has 6 north-facing windows (1.5 m × 1.5 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 45 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.0,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R5b",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 4.2 meters high. Each floor has 6 north-facing windows (1.5 m × 1.5 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 45 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 4.2,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 5,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 7,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 2,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  },
+  {
+   "id": "R6",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.3 meters high. Each floor has 10 north-facing windows (1.5 m × 1.5 m), 6 east-facing, 10 south-facing, and 6 west-facing windows of the same size. The building orientation is 45 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 10,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "east": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "south": {
+      "count": 10,
+      "width": 1.5,
+      "height": 1.5
+     },
+     "west": {
+      "count": 6,
+      "width": 1.5,
+      "height": 1.5
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 96
+   }
+  },
+  {
+   "id": "R7",
+   "group": "perturb",
+   "flow": "single",
+   "prompt": "My building is 20.8 meters long and 14.2 meters wide, with three stories. Each floor is 3.3 meters high. Each floor has 6 north-facing windows (0.9 m × 1.8 m), 5 east-facing, 7 south-facing, and 2 west-facing windows of the same size. The building orientation is 45 degrees. The building is located in Seoul, South Korea. I want to start building simulation.",
+   "reference": {
+    "length": 20.8,
+    "width": 14.2,
+    "floor_height": 3.3,
+    "floors": 3,
+    "orientation": 45,
+    "location": "Seoul, South Korea",
+    "windows": {
+     "north": {
+      "count": 6,
+      "width": 0.9,
+      "height": 1.8
+     },
+     "east": {
+      "count": 5,
+      "width": 0.9,
+      "height": 1.8
+     },
+     "south": {
+      "count": 7,
+      "width": 0.9,
+      "height": 1.8
+     },
+     "west": {
+      "count": 2,
+      "width": 0.9,
+      "height": 1.8
+     }
+    }
+   },
+   "expected": {
+    "zones": 3,
+    "fenestration": 60
+   }
+  }
+ ]
+}
